@@ -5,9 +5,11 @@
 [![Site Status](https://img.shields.io/website?url=https%3A%2F%2Finitfinity.io)](https://initfinity.io)
 [![Reddit](https://img.shields.io/reddit/subreddit-subscribers/initfinity?style=flat&logo=reddit&logoColor=white&label=r/initfinity)](https://www.reddit.com/r/initfinity)
 
-> Made with ❤️ by [Jay Mathis](https://jaymath.is)
+> Operated by Universal Syntax, LLC
 
-**Initfinity** is a powerful, modern visual programming platform that lets you build complex automated workflows with no coding required but the power to use code when necessary. Simply connect blocks together, configure them, and watch your automation come to life. There are many workflow builders, but Initfinity is built to be more geared toward power users and developers.
+Automation you can see, run, and ship.
+
+Initfinity is a local-first workspace for building, running, and shipping automations, visually or as code, by you or your AI agents. Connect blocks, add code when you need it. There are many workflow builders, but Initfinity is built to be more geared toward power users and developers.
 
 > **Free & browser-based.** No installation, no account required — just open [initfinity.io](https://initfinity.io) and start building. Your workflows, files, and credentials all live locally in your browser. Optional cloud features like AI generation and chat, Hosted Flows, and AI Agents require a free account.
 
@@ -33,9 +35,9 @@ Don't know where to start? Describe what you want to build in plain language and
 
 ### Fast, Parallel Execution
 
-Initfinity runs your workflows with a high-performance engine that processes multiple tasks simultaneously, keeping everything fast and responsive.
+Initfinity runs independent nodes at the same time, in Web Workers, so heavy work does not freeze the editor.
 
-### 40+ Ready-to-Use Nodes
+### 100+ Built-In Nodes
 
 Choose from a large library of pre-built building blocks:
 
@@ -67,7 +69,7 @@ Keep your ideas close with the built-in **Notes** panel: a full markdown note ed
 
 ### Jukebox
 
-Set the mood while you build. The built-in Jukebox lets you play background music directly within the app, so you can stay in the zone without switching windows. Choose from a built-in library, Spotify, or a custom URL.
+Set the mood while you build. The built-in Jukebox lets you play background music directly within the app, so you can stay in the zone without switching windows. Choose from ambient scenes, internet radio, or a custom URL.
 
 ### Hosted Flows
 
@@ -116,3 +118,9 @@ Initfinity includes a built-in **Debug Panel** with node execution logs, state i
 ## Privacy & Data
 
 Your workflows run entirely in your browser. No data is sent to any server unless your workflow explicitly fetches a URL or calls an external API (like OpenAI). Your files are stored locally in your browser.
+
+---
+
+## License
+
+Initfinity is free to use at [initfinity.io](https://initfinity.io) but is proprietary software owned by Magos Holdings, LLC and operated under license by Universal Syntax, LLC; all rights reserved. See [LICENSE](LICENSE) and the [Terms of Service](https://initfinity.io/terms). Third-party component licenses are listed in [THIRDPARTY-NOTICES.txt](THIRDPARTY-NOTICES.txt).
